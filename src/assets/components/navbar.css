@@ -1,26 +1,24 @@
 .navbar {
   position: fixed;
-  top: 30px;               /* sedikit dari atas biar efek floating */
-  left: 30px;
-  right: 30px;
+  top: 3%;               /* sedikit dari atas biar efek floating */
+  left: 3%;
+  right: 3%;
   height: 70px;            /* tinggi navbar */
-  background: rgba(255, 255, 255, 0.8); /* putih semi-transparan 80% */
+  background: rgba(205, 204, 204, 100); 
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 0 30px;
-  border-radius: 18px;     /* rounded */
-  backdrop-filter: blur(6px); /* biar teks lebih jelas */
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* efek floating */
+  border-radius: 32px;     /* rounded */
   z-index: 1000;
-  font-family: "Minecraft Regular", sans-serif;
+  font-family: "Moon", sans-serif;
   font-weight: bold;
   color: #000;             /* teks hitam supaya kontras */
 }
 
 .nav-logo {
-  font-family: "Minecraft Regular";
-  font-size: 22px;
+  font-family: "MoonB";
+  font-size: 38px;
   color: white;
   text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
 }
@@ -35,53 +33,56 @@
 .nav-links a {
   color: white;
   text-decoration: none;
-  font-family: "Minecraft Regular";
-  font-size: 16px;
+  font-family: "MoonB";
+  font-size: 26px;
   transition: color 0.2s;
 }
 
 .nav-links a:hover {
-  color: #7fc6d3;
+  color: #e7e7e7;
+  transform: scale(1.05);
+  transition: transform 0.2s; 
 }
+
 
 @media (max-width: 768px) {
 .navbar {
   position: fixed;
-  top: 20px;               /* sedikit dari atas biar efek floating */
-  left: 20px;
-  right: 20px;
+  top: 2%;               
+  left: 2%;
+  right: 2%;
   height: 50px;            /* tinggi navbar */
   background: rgba(255, 255, 255, 0.8); /* putih semi-transparan 80% */
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 10px;
+  padding: 1px;
   border-radius: 14px;     /* rounded */
   backdrop-filter: blur(6px); /* biar teks lebih jelas */
   box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* efek floating */
   z-index: 1000;
-  font-family: "Minecraft Regular", sans-serif;
+  font-family: "Moon", sans-serif;
   font-weight: bold;
   color: #000;             /* teks hitam supaya kontras */
 }
 
 .nav-logo {
-  font-family: "Minecraft Regular";
-  font-size: 10px;
+  font-family: "MoonB";
+  font-size: 24px;
   color: white;
 }
 
 .nav-links {
   list-style: none;
   display: flex;
-  gap: 4px;
+  gap: 2px;
 }
 
 .nav-links a {
   color: white;
   text-decoration: none;
-  font-family: "Minecraft Regular";
-  font-size: 8px;
+  font-family: "MoonB";
+  font-size: 12px;
   transition: color 0.2s;
 }
 

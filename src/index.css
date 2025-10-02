@@ -23,6 +23,8 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+
+  width: 100%;
 }
 
 a {
@@ -39,6 +41,7 @@ body {
   display: block;
   place-items: center;
   min-height: 100vh;
+  width: 100%;
 }
 
 h1 {
@@ -80,13 +83,19 @@ button:focus-visible {
 
 
 /* @font-face kit by Fonts2u (https://fonts2u.com) */
- @font-face 
- {font-family:"Minecraft Regular";
-    src:url("../Minecraft_Regular/1_Minecraft-Regular.eot?") 
-    format("eot"),url("../Minecraft_Regular/1_Minecraft-Regular.woff") 
-    format("woff"),url("../Minecraft_Regular/1_Minecraft-Regular.ttf") 
-    format("truetype"),url("../Minecraft_Regular/1_Minecraft-Regular.svg#Minecraft-Regular") 
-    format("svg");font-weight:normal;font-style:normal;
+@font-face {
+  font-family: "Otra";
+  src: url("/public/OtraMasStf.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Moon";
+  src: url("/public/MoonFlower.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "MoonB";
+  src: url("/public/MoonFlowerB.ttf") format("truetype");
 }
 
 html {
@@ -95,7 +104,7 @@ html {
 
 
 body {
-  font-family: "Minecraft Regular", sans-serif;
+  font-family: "Moon", sans-serif;
 }
 
 .minecraft-text {
@@ -183,5 +192,4 @@ body {
     --chart-5: 340 75% 55%;
   }
 }
-
 

@@ -2,11 +2,48 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>nfnaa</title>
+    <link rel="icon" type="image/svg+xml" href="./src/assets/images/mail.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>LocknStamp</title>
+    <style>
+      #mobile-blocker {
+        position: fixed;
+        inset: 0;
+        background: #111;
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-family: sans-serif;
+        z-index: 9999;
+        text-align: center;
+        padding: 2rem;
+      }
+      #mobile-blocker.hidden {
+        display: none;
+      }
+    </style>
   </head>
   <body>
+    <div id="mobile-blocker">
+      <h1>Gunakan di Desktop</h1>
+      <p>Website ini hanya bisa diakses lewat laptop/PC.</p>
+    </div>
+
     <div id="root"></div>
+
+    <script>
+      function isMobile() {
+        return /Mobi|Android|iPhone|iPad|iPod|Opera Mini|IEMobile/i
+          .test(navigator.userAgent);
+      }
+      const blocker = document.getElementById("mobile-blocker");
+      if (!isMobile()) {
+        blocker.classList.add("hidden");
+      }
+    </script>
+
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

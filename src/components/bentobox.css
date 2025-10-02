@@ -1,5 +1,5 @@
 .bento-square {
-    background: rgba(255, 255, 255, 0.514);
+    background: rgba(217, 217, 217, 0.514);
 }
 
 .img-hover {
@@ -8,4 +8,18 @@
 
 .img-hover:hover {
   box-shadow: 0 5px 20px rgba(255, 255, 255, 0.849); /* bayangan muncul saat hover */
+}
+
+.color {
+    background: rgba(205, 204, 204, 100); 
+}
+
+.hoverr {
+  transform: scale(1);
+  transition-duration: 0.2s;
+}
+
+.hoverr:hover {
+  transform: scale(1.05);
+  transition-duration: 0.2s;
 }

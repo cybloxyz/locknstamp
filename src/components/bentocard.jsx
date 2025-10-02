@@ -1,53 +1,33 @@
-import React from 'react';
-import "./bentobox.css"
-import "../index.css"
+import "./bentobox.css";
+import { motion, easeOut } from "framer-motion";
 
-const Bento = ({language, setLanguage}) => {
-    const sec1 = {en: `Website Maker Machine!`, id: `Mesin Pembuat Website!`}
-    const sec2 = {en: `Customize your Games for someone?`, id: `buat game custom untuk seseorang?`}
-    const sec3 = {en: `Website Maker Machine!`, id: `Mesin Pembuat Website!`}
-
-    return (
-        <div className="h-screen w-full flex items-center justify-center bg-transparent sm:m-20 m-2">
-            <div className="grid h-full w-full 
-                            sm:grid-cols-6 sm:grid-rows-10 
-                            grid-cols-3 grid-rows-7 
-                            md:gap-8 gap-2 p-6 m-0
-                            xl:m-64 lg:m-16 md:m-2" >
-                <div className="sm:col-span-2 sm:row-span-4 
-                                col-span-1 row-span-1 
-                                sm:rounded-3xl rounded-2xl bento-square  backdrop-blur-lg img-hover
-                                flex items-center justify-center">
-                 <h1 className='sm:text-4xl text-sm flex items-center justify-center'>
-                    
-                 </h1>
-                </div>             
-                <div className="sm:col-span-4 sm:row-span-4 
-                                col-span-2 row-span-2 
-                                sm:rounded-3xl rounded-2xl bento-square  backdrop-blur-lg img-hover  flex items-center justify-center">
-                 <h1 className='sm:text-4xl text-sm'>
-                    
-                 </h1>
-                </div> 
-                <div className="sm:col-span-1 sm:row-span-3 
-                                col-span-1 row-span-3 
-                                sm:rounded-3xl rounded-2xl bento-square  backdrop-blur-lg img-hover flex justify-center items-center">
-                 <h1 className='sm:text-4xl text-sm'>
-                    
-                 </h1>
-                </div> 
-                <div className="sm:col-span-3 sm:row-span-3 
-                                col-span-2 row-span-1
-                                sm:rounded-3xl rounded-2xl bento-square  backdrop-blur-lg img-hover"></div>
-                <div className="sm:col-span-2 sm:row-span-3 
-                                col-span-2 row-span-1
-                                sm:rounded-3xl rounded-2xl bento-square  backdrop-blur-lg img-hover"></div>
-                <div className="sm:col-span-6 sm:row-span-2
-                                col-span-3 row-span-1 
-                                sm:rounded-3xl rounded-2xl bento-square  backdrop-blur-lg img-hover"></div> 
-            </div>         
-        </div>
-    );
-};
-
-export default Bento;
+export default function Boxes() {
+  return (
+    <div className="grid lg:grid-cols-3 md:grid-cols-3 sm:grid-cols-1 grid-cols-1 lg:gap-24 md:gap-16 sm:gap-8 gap-2 lg:p-4 md:p-4 sm:p-2 p-1 lg:mt-64 md:mt-56 sm:mt-48 mt-24 lg:mx-8 md:mx-8 sm:mx-4 mx-2">
+        <motion.button
+          className="border-0 outline-none focus:outline-none bg-transparent"
+          initial={{x:-200, opacity:0}}
+          animate={{x:0, opacity:1}}
+          exit={{y:200, opacity:0}}
+          transition={{duration: 0.6, ease: easeOut}}>
+        <div className="color lg:h-[400px] lg:w-[450px] md:h-[300px] md:w-[350px] sm:h-[200px] sm:w-[250px] h-48 w-64 flex items-center justify-center rounded-3xl hoverr lg:text-4xl md:text-4xl sm:text-2xl text-2xl">Box 1</div>
+        </motion.button>
+        <motion.button 
+          initial={{y:200, opacity:0}}
+          animate={{y:0, opacity:2}}
+          exit={{y:-200, opacity:0}}
+          transition={{duration: 0.6, ease: easeOut}}
+          className="border-0 outline-none focus:outline-none bg-transparent">
+        <div className="color lg:h-[400px] lg:w-[450px] md:h-[300px] md:w-[350px] sm:h-[200px] sm:w-[250px] h-48 w-64 flex items-center justify-center rounded-3xl hoverr lg:text-4xl md:text-4xl sm:text-2xl text-2xl">Box 2</div>
+        </motion.button>
+        <motion.button
+          initial={{x:200, opacity:0}}
+          animate={{x:0, opacity:1}}
+          exit={{x:-200, opacity:0}}
+          transition={{duration: 0.6, ease: easeOut}}
+          className="border-0 outline-none focus:outline-none bg-transparent">
+        <div className="color lg:h-[400px] lg:w-[450px] md:h-[300px] md:w-[350px] sm:h-[200px] sm:w-[250px] h-48 w-64 flex items-center justify-center rounded-3xl hoverr lg:text-4xl md:text-4xl sm:text-2xl text-2xl">Box 3</div>
+        </motion.button>
+    </div>
+  );
+}
